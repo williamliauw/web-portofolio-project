@@ -48,9 +48,14 @@ Query memakai prepared statement, output di-escape, form memakai token CSRF, ID 
 
 ## Tangkapan layar
 
-docs/screenshots/layar-utama.png
-docs/screenshots/tentang-akademik-1.png
-docs/screenshots/tentang-akademik-2.png
-docs/screenshots/proyek.png
-docs/screenshots/sertifikat-organisasi.png
-docs/screenshots/kontak.png
+![Layar utama](docs/screenshots/layar-utama.png)
+
+![Tentang saya dan akademik (1)](docs/screenshots/tentang-akademik-1.png)
+
+![Tentang saya dan akademik (2)](docs/screenshots/tentang-akademik-2.png)
+
+![Proyek](docs/screenshots/proyek.png)
+
+![Sertifikat dan organisasi](docs/screenshots/sertifikat-organisasi.png)
+
+![Kontak](docs/screenshots/kontak.png)
