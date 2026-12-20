@@ -1,0 +1,20 @@
+# kredensial dan konfigurasi lokal
+config/database.php
+.env
+
+# unggahan admin (folder dan .htaccess tetap ikut)
+assets/uploads/*
+!assets/uploads/.htaccess
+!assets/uploads/.gitkeep
+
+# log dan file sementara
+*.log
+error_log
+*.bak
+*.tmp
+
+# editor dan sistem operasi
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
